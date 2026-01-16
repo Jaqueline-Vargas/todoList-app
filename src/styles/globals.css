@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@font-face{
+   font-family: Josefin Sans;
+   font-style:normal;
+   font-weight:400;
+   font-display:swap;
+   src: url(/fonts/JosefinSans-VariableFont_wght.ttf) format("truetype");
+}
+
+@theme {
+    --color-primary-blue: hsl(220, 98%, 61%);
+    --color-primary-purple: hsl(280, 87%, 65%);
+    --color-primary-light-blue: hsl(192, 100%, 67%);
+
+    --color-light-white: hsl(0, 0%, 98%);
+    --color-neutral-white: hsl(234, 39%, 85%);
+    --color-light-gray: hsl(233, 11%, 84%);
+    --color-neutral-gray: hsl(236, 9%, 61%);
+    --color-light-navy: hsl(235, 19%, 35%);
+
+    --color-dark-navy: hsl(235, 21%, 11%);
+    --color-dark-grayish-navy: hsl(235, 24%, 19%);
+    --color-little-dark-white: hsl(236, 33%, 92%);
+    --color-dark-medium-gray: hsl(235, 16%, 43%);
+    --color-dark-gray: hsl(233, 14%, 35%);
+    --color-darkness-gray: hsl(237, 14%, 26%);
+
+
+    --font-primary: 'Josefin Sans', sans-serif;
+}
+
+body{
+  font-family: var(--font-primary)  
+}
+
+@layer base {
+  .theme-light{
+    @apply bg-[url('/images/bg-desktop-light.jpg')] bg-cover bg-no-repeat bg-center h-80;
+  }
+
+  .theme-dark{
+    @apply bg-[url('/images/bg-desktop-dark.jpg')] bg-cover bg-no-repeat bg-center h-80;
+  }
+
+}
